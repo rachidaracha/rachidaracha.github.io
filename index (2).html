@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(s){s.dataset.zone='12526411',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<title>QuickKit - Free Online Text Tools</title>
+<meta name="description" content="Free online tools: word counter, text case converter, password generator and text cleaner. No sign-up, runs in your browser.">
+<style>
+  :root{--bg:#0f1424;--card:#1a2236;--card2:#222c45;--text:#eef1fa;--muted:#aab3cc;--accent:#8b7bff;--accent2:#6f5df0;--ok:#3fbf7f}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+  header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#141b2e;border-bottom:1px solid #263050}
+  .logo{font-weight:800;font-size:20px}.logo span{color:var(--accent)}
+  header a{color:var(--muted);font-size:13px;text-decoration:none}
+  .hero{text-align:center;padding:36px 16px 20px}
+  .badge{display:inline-block;background:var(--card2);color:var(--muted);font-size:12px;padding:5px 12px;border-radius:20px}
+  h1{font-size:34px;margin:14px 0 10px;line-height:1.15}
+  h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);max-width:480px;margin:0 auto;font-size:15px}
+  main{max-width:900px;margin:0 auto;padding:16px;display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:700px){main{grid-template-columns:1fr 1fr}}
+  .tool{background:var(--card);border:1px solid #263050;border-radius:14px;padding:18px}
+  .tool h2{margin:0 0 4px;font-size:18px}
+  .tool p.d{margin:0 0 12px;color:var(--muted);font-size:13px}
+  label{display:block;font-size:12px;font-weight:600;margin-bottom:6px}
+  textarea,input[type=text],input[type=number]{width:100%;background:#121a2d;color:var(--text);border:1px solid #2c3858;border-radius:8px;padding:10px;font-size:14px;font-family:inherit}
+  textarea{min-height:110px;resize:vertical}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+  button{background:var(--accent2);color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:13px;font-weight:600;cursor:pointer}
+  button.sec{background:var(--card2);color:var(--text)}
+  .stat{background:var(--card2);padding:7px 12px;border-radius:8px;font-size:12px;font-weight:600}
+  .msg{font-size:12px;color:var(--ok);min-height:16px;margin-top:8px}
+  .sponsor{max-width:868px;margin:0 16px;background:#251f4a;border:1px solid #3a3270;border-radius:14px;padding:18px;text-align:center}
+  @media(min-width:932px){.sponsor{margin:0 auto}}
+  .sponsor small{color:var(--muted);letter-spacing:.06em;font-size:11px}
+  .sponsor p{margin:8px 0;font-size:14px}
+  .sponsor a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:9px 18px;border-radius:8px}
+  section.about{max-width:868px;margin:24px auto;padding:0 16px}
+  section.about h2{font-size:20px}
+  section.about p,section.about li{color:var(--muted);font-size:14px}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 16px 40px;border-top:1px solid #1d2640;margin-top:30px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Quick<span>Kit</span>.</div>
+  <a href="#tools">Explore tools &darr;</a>
+</header>
+
+<div class="hero">
+  <span class="badge">100% Free &bull; No sign-up required</span>
+  <h1>Simple tools.<br><span>Better productivity.</span></h1>
+  <p>Everyday utilities for writing, formatting, and security. Fast, easy to use, and processed right in your browser.</p>
+</div>
+
+<main id="tools">
+
+  <!-- Word Counter -->
+  <div class="tool">
+    <h2>Word Counter</h2>
+    <p class="d">Count words, characters, and estimated reading time instantly.</p>
+    <label for="wc">Your text</label>
+    <textarea id="wc" placeholder="Type or paste your text here..."></textarea>
+    <div class="row">
+      <span class="stat" id="wcWords">0 words</span>
+      <span class="stat" id="wcChars">0 characters</span>
+      <span class="stat" id="wcTime">0 min read</span>
+      <button class="sec" id="wcClear">Clear</button>
+    </div>
+  </div>
+
+  <!-- Text Case Converter -->
+  <div class="tool">
+    <h2>Text Case Converter</h2>
+    <p class="d">Quickly switch between uppercase, lowercase, and title case.</p>
+    <label for="tc">Text to convert</label>
+    <textarea id="tc" placeholder="Enter your text..."></textarea>
+    <div class="row">
+      <button id="tcUp">UPPERCASE</button>
+      <button id="tcLow">lowercase</button>
+      <button id="tcTitle">Title Case</button>
+      <button class="sec" id="tcCopy">Copy text</button>
+    </div>
+    <div class="msg" id="tcMsg"></div>
+  </div>
+
+  <!-- Password Generator -->
+  <div class="tool">
+    <h2>Password Generator</h2>
+    <p class="d">Create a strong random password on your device.</p>
+    <div class="row" style="margin-top:0">
+      <label for="pwLen" style="margin:0">Length</label>
+      <input type="number" id="pwLen" value="16" min="6" max="64" style="width:80px">
+      <label style="margin:0;display:flex;gap:6px;align-items:center">
+        <input type="checkbox" id="pwSym" checked> Include symbols
+      </label>
+    </div>
+    <label for="pwOut" style="margin-top:12px">Generated password</label>
+    <input type="text" id="pwOut" readonly>
+    <div class="row">
+      <button id="pwGen">Generate password</button>
+      <button class="sec" id="pwCopy">Copy</button>
+    </div>
+    <div class="msg" id="pwMsg"></div>
+  </div>
+
+  <!-- Text Cleaner -->
+  <div class="tool">
+    <h2>Text Cleaner</h2>
+    <p class="d">Remove extra spaces and blank lines from your writing.</p>
+    <label for="cl">Paste messy text</label>
+    <textarea id="cl" placeholder="Paste text with extra spaces and blank lines..."></textarea>
+    <div class="row">
+      <button id="clRun">Clean text</button>
+      <button class="sec" id="clCopy">Copy text</button>
+    </div>
+    <div class="msg" id="clMsg"></div>
+  </div>
+
+</main>
+
+<div class="sponsor">
+  <small>SPONSORED LINK &bull; ADVERTISEMENT</small>
+  <p><strong>Support our free tools</strong></p>
+  <p>Visit our advertising partner. This is optional and opens an external website.</p>
+  <a href="https://uplcm.com/4/12524550" target="_blank" rel="sponsored noopener noreferrer">Visit sponsor &nearr;</a>
+</div>
+
+<section class="about">
+  <h2>Why QuickKit?</h2>
+  <p>All four utilities run locally in your browser. Your input text and passwords are not sent to our servers. No account is needed to use the tools.</p>
+  <ul>
+    <li><strong>Word Counter:</strong> useful for essays, social media posts and SEO articles.</li>
+    <li><strong>Text Case Converter:</strong> fix text typed with Caps Lock or format titles quickly.</li>
+    <li><strong>Password Generator:</strong> uses your browser's secure random generator.</li>
+    <li><strong>Text Cleaner:</strong> tidy up text copied from PDFs, emails or websites.</li>
+  </ul>
+</section>
+
+<footer>
+  &copy; QuickKit &bull; Free online tools<br>
+  Independent utility website &bull; Sponsored links are clearly labeled
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+
+function flash(id, text){
+  $(id).textContent = text;
+  setTimeout(() => { $(id).textContent = ''; }, 2000);
+}
+function copy(value, msgId){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(value).then(() => flash(msgId, 'Copied!'));
+  } else {
+    const t = document.createElement('textarea');
+    t.value = value; document.body.appendChild(t); t.select();
+    document.execCommand('copy'); document.body.removeChild(t);
+    flash(msgId, 'Copied!');
+  }
+}
+
+/* Word counter */
+function updateWC(){
+  const v = $('wc').value;
+  const words = v.trim() ? v.trim().split(/\s+/).length : 0;
+  $('wcWords').textContent = words + (words === 1 ? ' word' : ' words');
+  $('wcChars').textContent = v.length + ' characters';
+  $('wcTime').textContent = (words ? Math.max(1, Math.ceil(words / 200)) : 0) + ' min read';
+}
+$('wc').addEventListener('input', updateWC);
+$('wcClear').onclick = () => { $('wc').value = ''; updateWC(); };
+
+/* Case converter */
+$('tcUp').onclick = () => { $('tc').value = $('tc').value.toUpperCase(); };
+$('tcLow').onclick = () => { $('tc').value = $('tc').value.toLowerCase(); };
+$('tcTitle').onclick = () => {
+  $('tc').value = $('tc').value.toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase());
+};
+$('tcCopy').onclick = () => copy($('tc').value, 'tcMsg');
+
+/* Password generator */
+function generate(){
+  let len = parseInt($('pwLen').value, 10);
+  if(isNaN(len)) len = 16;
+  len = Math.min(64, Math.max(6, len));
+  $('pwLen').value = len;
+  let chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789';
+  if($('pwSym').checked) chars += '!@#$%^&*?-_+=';
+  const arr = new Uint32Array(len);
+  crypto.getRandomValues(arr);
+  let out = '';
+  for(let i = 0; i < len; i++) out += chars[arr[i] % chars.length];
+  $('pwOut').value = out;
+  flash('pwMsg', 'New password generated.');
+}
+$('pwGen').onclick = generate;
+$('pwCopy').onclick = () => copy($('pwOut').value, 'pwMsg');
+generate();
+
+/* Text cleaner */
+$('clRun').onclick = () => {
+  $('cl').value = $('cl').value
+    .replace(/[ \t]+/g, ' ')
+    .replace(/ *\n */g, '\n')
+    .replace(/\n{2,}/g, '\n')
+    .trim();
+  flash('clMsg', 'Text cleaned.');
+};
+$('clCopy').onclick = () => copy($('cl').value, 'clMsg');
+</script>
+</body>
+</html>
